@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="src/tauri/icons/icon.png" width="88" height="88" alt="Proxy Client Widget icon">
+<img src="src/tauri/icons/icon.png" width="88" height="88" alt="VPN Client Widget icon">
 
-<h1>Proxy Client Widget</h1>
+<h1>VPN Client Widget</h1>
 
 **Your connection, at a glance.**
 

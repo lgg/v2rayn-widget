@@ -1,8 +1,29 @@
-# Proxy Client Widget
+<div align="center">
 
-Portable Windows utility with a compact always-visible dashboard for desktop proxy/VPN clients.
+<img src="src/tauri/icons/icon.png" width="88" height="88" alt="Proxy Client Widget icon">
+
+<h1>Proxy Client Widget</h1>
+
+**Your connection, at a glance.**
+
+A compact, portable Windows dashboard for desktop proxy and VPN clients.<br>See connection status and diagnostics, with client-specific controls.
+
+[![DOWNLOAD PORTABLE](https://img.shields.io/badge/DOWNLOAD%20PORTABLE-2c7af0?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/lgg/v2rayn-widget/releases/tag/v1.0.0)
+
+![Version v1.0.0](https://img.shields.io/badge/version-v1.0.0-2c7af0)
+![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)
+![Clients v2rayN and Happ](https://img.shields.io/badge/clients-v2rayN%20%2B%20Happ-2c7af0)
+![Tauri 2](https://img.shields.io/badge/Tauri-2-555)
+
+[Adapter status](#adapter-status) · [Using Happ](#using-happ) · [Portable build](#build-portable-executable) · [Installer build](#build-windows-installer) · [Development](#development)
+
+</div>
+
+---
 
 The project started as a v2rayN TUN widget. It now uses explicit operational adapters so the same frontend and Tauri command layer can work with v2rayN, Happ and future clients.
+
+Adapter capabilities differ; Happ connection control is experimental and opt-in. See the status matrix below.
 
 ## Adapter status
 

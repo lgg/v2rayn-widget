@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="src/tauri/icons/icon.png" width="88" height="88" alt="VPN Client Widget icon">
+<img src="docs/branding/vpn-widget-logo.webp" width="88" height="88" alt="VPN Client Widget icon">
 
 <h1>VPN Client Widget</h1>
 
